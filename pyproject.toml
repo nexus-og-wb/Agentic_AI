@@ -18,6 +18,7 @@ dependencies = [
     "langgraph>=1.2.20",
     "langgraph-checkpoint-postgres>=3.2.1",
     "mermaid-magic>=0.1.4",
+    "pandas>=3.1.1",
     "psycopg-pool>=3.3.3",
     "psycopg[binary,binary-poll,pool]>=3.3.8",
     "pydantic>=2.14.3",
